@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>O'lo Store — Boutique tech & électronique</title>
+  <meta name="description" content="O'lo Store : smartphones, audio, ordinateurs, montres connectées. Livraison rapide, garantie 2 ans.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <script type="module" crossorigin src="/assets/index-B5Qt9EMX.js"></script>
+</head>
+<body>
+
+  <!-- BANDEAU PROMOTIONNEL -->
+  <div class="promo-banner">
+    🚚 Livraison offerte dès <span>55000FCFA</span> · Retours gratuits sous 30 jours · Paiement sécurisé
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="nav-logo">O'lo<span>Store</span></a>
+      <div class="nav-links">
+        <a href="#" class="active">Accueil</a>
+        <a href="#catalogue">Catalogue</a>
+        <a href="#categories">Catégories</a>
+        <a href="#promo">Promotions</a>
+      </div>
+      <div class="nav-actions">
+        <button class="nav-icon-btn" id="btn-search" aria-label="Rechercher">🔍</button>
+        <button class="nav-icon-btn" id="btn-wishlist-nav" aria-label="Wishlist">❤️</button>
+        <button class="nav-icon-btn" id="btn-open-cart" aria-label="Panier">
+          🛒
+          <span class="badge-count" id="cart-count">0</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <div class="hero-eyebrow">Nouvelle collection 2026</div>
+          <h1 class="hero-title">
+            La tech qui<br><em>amplifie</em> votre<br>quotidien.
+          </h1>
+          <p class="hero-desc">
+            Sélection premium de smartphones, audio, ordinateurs et accessoires.
+            Livraison express, garantie 2 ans sur tous nos produits.
+          </p>
+          <div class="hero-btns">
+            <a href="#catalogue" class="btn-primary">Découvrir le catalogue →</a>
+            <a href="#promo" class="btn-secondary">Voir les promos</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <div class="stat-num">50k+</div>
+              <div class="stat-lbl">Clients heureux</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-num">4.8/5</div>
+              <div class="stat-lbl">Note moyenne</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-num">48h</div>
+              <div class="stat-lbl">Livraison express</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-badge-float top-left">
+            <div class="badge-icon">🎧</div>
+            <div>
+              <div class="badge-product-name">Casque Pro X</div>
+              <div class="badge-stars">★★★★★ <span class="badge-rating">4.8 (2.4k)</span></div>
+            </div>
+          </div>
+          <div class="hero-img-wrap">
+            <img id="hero-main-img"
+              src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&q=80"
+              alt="Casque Pro X — O'lo Store">
+          </div>
+          <div class="hero-badge-float bottom-right">
+            <div class="badge-label-sm">Prix spécial</div>
+            <div class="badge-price">249€</div>
+            <div class="badge-price-old">299€</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AVANTAGES -->
+  <div class="perks">
+    <div class="container">
+      <div class="perks-grid">
+        <div class="perk-item">
+          <div class="perk-icon">🚚</div>
+          <div>
+            <div class="perk-title">Livraison offerte</div>
+            <div class="perk-desc">Dès 50€ d'achat</div>
+          </div>
+        </div>
+        <div class="perk-item">
+          <div class="perk-icon">🛡️</div>
+          <div>
+            <div class="perk-title">Garantie 2 ans</div>
+            <div class="perk-desc">Sur tous nos produits</div>
+          </div>
+        </div>
+        <div class="perk-item">
+          <div class="perk-icon">💬</div>
+          <div>
+            <div class="perk-title">Support 7j/7</div>
+            <div class="perk-desc">Par chat ou email</div>
+          </div>
+        </div>
+        <div class="perk-item">
+          <div class="perk-icon">🔒</div>
+          <div>
+            <div class="perk-title">Paiement sécurisé</div>
+            <div class="perk-desc">CB, Apple & Google Pay</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CATÉGORIES -->
+  <section id="categories">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">Explorer</div>
+        <h2 class="section-title">Toutes les catégories</h2>
+        <p class="section-subtitle">Trouvez ce qui vous correspond.</p>
+      </div>
+      <div class="categories-grid" id="categories-grid"></div>
+    </div>
+  </section>
+
+  <!-- CATALOGUE -->
+  <section id="catalogue" class="catalogue-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">Catalogue</div>
+        <h2 class="section-title">Nos produits</h2>
+        <p class="section-subtitle">Qualité premium, prix compétitifs.</p>
+      </div>
+      <div class="products-grid" id="products-grid"></div>
+    </div>
+  </section>
+
+  <!-- BANNIÈRE PROMO -->
+  <div id="promo">
+    <div class="promo-section">
+      <div class="promo-card">
+        <div class="promo-content">
+          <div class="promo-label">⚡ Offre limitée</div>
+          <h2 class="promo-title">Jusqu'à<br><em>−20%</em> sur<br>l'audio premium</h2>
+          <p class="promo-desc">Stock limité. Profitez de notre sélection audio à prix cassé. Foncez !</p>
+          <a href="#catalogue" class="btn-promo">Voir les offres →</a>
+        </div>
+        <div class="promo-images">
+          <div class="promo-img-item">
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&q=80" alt="Casque Pro X">
+          </div>
+          <div class="promo-img-item">
+            <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=400&q=80" alt="Pulse Watch">
+          </div>
+          <div class="promo-img-item">
+            <img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=400&q=80" alt="Accessoire">
+          </div>
+          <div class="promo-img-item">
+            <img src="https://images.unsplash.com/photo-1484788984921-03950022c38b?w=400&q=80" alt="Laptop">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- NEWSLETTER -->
+  <div class="newsletter">
+    <div class="container">
+      <div class="newsletter-inner">
+        <div class="newsletter-icon">📬</div>
+        <h2 class="newsletter-title">Offres exclusives & nouveautés</h2>
+        <p class="newsletter-desc">Rejoignez 50 000 passionnés de tech. Zéro spam, que du bon.</p>
+        <div class="newsletter-form">
+          <input type="email" id="newsletter-email" placeholder="votre@email.com" aria-label="Adresse email">
+          <button id="btn-newsletter">S'abonner</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">O'lo<span>Store</span></div>
+          <p class="footer-tagline">Votre boutique tech de confiance. Produits sélectionnés, livraison rapide, support 7j/7.</p>
+          <div class="footer-social">
+            <a href="#" class="social-btn" aria-label="Instagram">📸</a>
+            <a href="#" class="social-btn" aria-label="Twitter">🐦</a>
+            <a href="#" class="social-btn" aria-label="YouTube">▶️</a>
+            <a href="#" class="social-btn" aria-label="TikTok">🎵</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-title">Boutique</div>
+          <div class="footer-links">
+            <a href="#catalogue">Catalogue</a>
+            <a href="#categories">Catégories</a>
+            <a href="#promo">Promotions</a>
+            <a href="#">Nouveautés</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-title">Aide</div>
+          <div class="footer-links">
+            <a href="#">Livraison & retours</a>
+            <a href="#">Garantie 2 ans</a>
+            <a href="#">FAQ</a>
+            <a href="#">Nous contacter</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-title">À propos</div>
+          <div class="footer-links">
+            <a href="#">Notre histoire</a>
+            <a href="#">Partenaires</a>
+            <a href="#">Blog tech</a>
+            <a href="#">Mentions légales</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 O'lo Store — Tous droits réservés.</span>
+        <div class="payment-methods">
+          <span class="pay-badge">CB</span>
+          <span class="pay-badge">Apple Pay</span>
+          <span class="pay-badge">Google Pay</span>
+          <span class="pay-badge">PayPal</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PANIER DRAWER -->
+  <div class="cart-overlay" id="cart-overlay"></div>
+  <div class="cart-drawer" id="cart-drawer" aria-label="Panier">
+    <div class="cart-header">
+      <h2>Mon panier 🛒</h2>
+      <button class="btn-close-cart" id="btn-close-cart" aria-label="Fermer le panier">✕</button>
+    </div>
+    <div class="cart-items" id="cart-items-list"></div>
+    <div class="cart-footer" id="cart-footer" style="display:none">
+      <div class="cart-total-row">
+        <span class="cart-total-label">Total</span>
+        <span class="cart-total-price" id="cart-total">0 €</span>
+      </div>
+      <button class="btn-checkout" id="btn-checkout">Passer la commande →</button>
+    </div>
+  </div>
+
+  <!-- TOASTS -->
+  <div class="toast-container" id="toast-container"></div>
+
+</body>
+</html>

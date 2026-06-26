@@ -1,0 +1,51 @@
+/* ── Newsletter ──────────────────────────────────────────────────────────────── */
+.newsletter {
+  background: var(--c-surface);
+  padding: 72px 0;
+}
+.newsletter-inner {
+  text-align: center;
+  max-width: 540px;
+  margin: 0 auto;
+}
+.newsletter-icon  { font-size: 40px; margin-bottom: 16px; }
+.newsletter-title {
+  font-family: var(--font-display);
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  margin-bottom: 10px;
+}
+.newsletter-desc { color: var(--c-muted); margin-bottom: 28px; }
+
+.newsletter-form {
+  display: flex;
+  gap: 8px;
+  max-width: 420px;
+  margin: 0 auto;
+}
+.newsletter-form input {
+  flex: 1;
+  padding: 13px 16px;
+  border: 1.5px solid var(--c-border);
+  border-radius: var(--radius-md);
+  font-family: var(--font-body);
+  font-size: 14px;
+  background: var(--c-bg);
+  color: var(--c-dark);
+  outline: none;
+  transition: border-color .2s;
+}
+.newsletter-form input:focus { border-color: var(--c-accent); }
+.newsletter-form input::placeholder { color: var(--c-muted); }
+.newsletter-form button {
+  background: var(--c-accent);
+  color: #fff;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 13px 22px;
+  border-radius: var(--radius-md);
+  transition: background .2s;
+  white-space: nowrap;
+}
+.newsletter-form button:hover { background: var(--c-accent2); }

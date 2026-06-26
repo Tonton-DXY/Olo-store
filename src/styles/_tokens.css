@@ -1,0 +1,34 @@
+/* ── Design tokens — modifiez ici pour changer tout le thème ────────────────── */
+:root {
+  /* Couleurs */
+  --c-bg:       #F8F7F4;
+  --c-surface:  #FFFFFF;
+  --c-accent:   #1A6BFF;
+  --c-accent2:  #0D47C8;
+  --c-dark:     #0D0D0D;
+  --c-muted:    #6B6B6B;
+  --c-border:   #E5E5E5;
+  --c-tag-bg:   #EEF3FF;
+  --c-tag-txt:  #1A6BFF;
+  --c-promo:    #FF3B3B;
+  --c-star:     #F5A623;
+  --c-success:  #00B37E;
+
+  /* Typographie */
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-body:    'Inter', sans-serif;
+
+  /* Bordures */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+
+  /* Ombres */
+  --shadow-card: 0 2px 16px rgba(0, 0, 0, 0.07);
+  --shadow-btn:  0 4px 14px rgba(26, 107, 255, 0.3);
+
+  /* Layout */
+  --nav-h: 64px;
+  --max-w: 1200px;
+}
